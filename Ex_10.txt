@@ -1,0 +1,19 @@
+  200  mkdir przykładowe_dane3.txt && echo -e "Biologia\nCHemia\nFizyka\nMatematyka\n" > przykładowe_dane3.txt
+  201  cd przykładowe_dane3.txt
+  202  cd ~
+  203  gzip przykładowe_dane3.txt
+  204  cd przykładowe_dane3.txt
+  205  gzip przykładowe_dane3.txt
+  206  echo przykładowe_dane3.txt
+  207  echo przykładowe_dane3.txt.gz
+  208  zcat przykładowe_dane3.txt.gz
+  209  zcat przykładowe_dane3.txt
+  210  cd ..
+  211  zcat przykładowe_dane3.txt.gz
+  212  cd przykładowe_dane3.txt
+  213  zmore przykładowe_dane3.txt.gz
+  214  zcat przykładowe_dane3.txt.gz
+  215  zcat przykładowe_dane3.txt
+  216  echo przykładowe_dane3.txt.gz
+  217  echo przykładowe_dane3.txt
+  218  history
